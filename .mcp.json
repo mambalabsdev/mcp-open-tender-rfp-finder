@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-open-tender-rfp-finder"
+        "@mambalabsdev/mcp-open-tender-rfp-finder@1.0.2"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
