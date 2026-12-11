@@ -6,6 +6,8 @@
 
 An MCP server for the Mamba Labs Open Tender and RFP Finder actor on Apify. Give it keywords, CPV codes, or buyer countries. Each run reads four official public notice portals and returns one row per open tender or RFP notice.
 
+![Open Tender and RFP Finder output sample](docs/screenshots/open-tender-rfp-finder.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
